@@ -1,24 +1,57 @@
-# Ignore Python compiled files
+# Python compiled files
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+*.py[cod]
+*$py.class
 
-# Ignore Virtual Environment
+# Virtual Environments
 venv/
+env/
+ENV/
+.venv
+virtualenv/
 
-# Ignore Environment Variables
+# Environment Variables (IMPORTANT - keeps secrets safe!)
 .env
+.env.local
+.env.*.local
 
-# Ignore log files
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Log files
 logs/
 *.log
+pip-log.txt
 
-# Ignore temporary files
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Temporary files
 *.tmp
-*.swp
+.cache/
 
-# Ignore dataset files (if any)
-data/
-*.csv
-*.json
+# OS specific
+Thumbs.db
+.DS_Store
+
+# Project specific - uncomment if you have these
+# data/
+# *.csv
+# audio_files/

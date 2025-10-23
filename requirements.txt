@@ -1,7 +1,14 @@
-twilio
-openai
-elevenlabs
-pydub
-flask
-soundfile
-python-dotenv
+# Core Framework
+Flask==3.0.0
+
+# Twilio for phone call handling
+twilio==8.11.0
+
+# OpenAI for AI responses
+openai==1.12.0
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Web server for production
+gunicorn==21.2.0
